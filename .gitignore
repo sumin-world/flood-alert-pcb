@@ -1,0 +1,21 @@
+# === PlatformIO (firmware) ===
+.pio/
+firmware/.pio/
+
+# === Python ===
+__pycache__/
+*.pyc
+*.py[cod]
+venv/
+.env
+*.db
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*~
